@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ND-HOTSPOT | Jual Voucher Internet</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    // Fungsi untuk mengarahkan ke WhatsApp
+    function beliVoucher(paket, harga) {
+      const nomor = "628129588587"; // ubah ke format internasional tanpa 0 di depan
+      const pesan = `Halo, saya ingin membeli voucher *${paket}* seharga *${harga}*. Mohon informasinya.`;
+      const url = `https://wa.me/${nomor}?text=${encodeURIComponent(pesan)}`;
+      window.location.href = url;
+    }
+  </script>
+</head>
+<body class="bg-gradient-to-b from-sky-50 to-blue-100 text-gray-800">
+
+  <!-- ===== NAVBAR MINIMALIS ===== -->
+  <header class="backdrop-blur-md bg-white/40 border-b border-blue-100 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center">
+      <h1 class="text-xl font-bold text-blue-600 tracking-wide">ND-HOTSPOT</h1>
+
+      <nav class="hidden md:flex space-x-8 text-gray-700 font-medium">
+        <a href="#" class="hover:text-blue-600 transition">Beranda</a>
+        <a href="#" class="hover:text-blue-600 transition">Cek Voucher</a>
+        <a href="#how-to-buy" class="hover:text-blue-600 transition">Cara Beli</a>
+      </nav>
+
+      <button onclick="toggleMenu()" class="md:hidden p-2 text-blue-600 hover:bg-blue-50 rounded-lg">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-3 bg-white/70 backdrop-blur-md border-t border-blue-100">
+      <a href="#" class="block py-2 text-gray-700 hover:text-blue-600">Beranda</a>
+      <a href="#" class="block py-2 text-gray-700 hover:text-blue-600">Cek Voucher</a>
+      <a href="#how-to-buy" class="block py-2 text-gray-700 hover:text-blue-600">Cara Beli</a>
+    </div>
+  </header>
+
+  <!-- ===== FILTERS ===== -->
+  <section class="max-w-6xl mx-auto px-4 mt-10">
+    <div class="flex flex-wrap justify-center gap-3 mb-10">
+      <button class="px-6 py-2 rounded-full bg-blue-600 text-white font-semibold shadow hover:bg-blue-700 transition">Semua Paket</button>
+      <button class="px-6 py-2 rounded-full border border-blue-500 text-blue-600 hover:bg-blue-500 hover:text-white transition font-semibold">Harian</button>
+      <button class="px-6 py-2 rounded-full border border-blue-500 text-blue-600 hover:bg-blue-500 hover:text-white transition font-semibold">Bulanan</button>
+    </div>
+
+    <h2 class="text-center text-3xl font-bold text-blue-600 mb-8 relative">
+      Pilih Paket Voucher
+      <span class="block w-24 h-1 bg-blue-500 mx-auto mt-2 rounded-full"></span>
+    </h2>
+
+    <!-- ===== VOUCHER GRID ===== -->
+    <div class="grid md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-8 place-items-center">
+
+      <!-- Paket 7 Jam -->
+      <div class="bg-white/80 backdrop-blur-md rounded-2xl shadow-xl hover:shadow-2xl transform hover:-translate-y-2 transition p-6 flex flex-col items-center w-full max-w-sm">
+        <div class="bg-gradient-to-tr from-blue-600 to-sky-500 rounded-full p-4 text-white mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+          </svg>
+        </div>
+        <h3 class="text-2xl font-bold text-blue-700">7 JAM</h3>
+        <p class="text-gray-600 mt-2 mb-5 text-center">Nikmati koneksi internet cepat dan stabil.</p>
+        <div class="flex justify-between items-center w-full mb-4 text-sm text-gray-500">
+          <span class="flex items-center gap-2">⏱ 7 Jam</span>
+          <span class="text-pink-600 font-bold text-lg">Rp 3.000</span>
+        </div>
+        <button onclick="beliVoucher('7 JAM', 'Rp 3.000')"
+          class="bg-gradient-to-r from-blue-600 to-sky-500 text-white w-full py-2.5 rounded-xl font-semibold hover:scale-[1.02] hover:shadow-lg transition">
+          Beli Sekarang
+        </button>
+      </div>
+
+      <!-- Paket 1 Hari -->
+      <div class="bg-white/80 backdrop-blur-md rounded-2xl shadow-xl hover:shadow-2xl transform hover:-translate-y-2 transition p-6 flex flex-col items-center w-full max-w-sm">
+        <div class="bg-gradient-to-tr from-blue-600 to-sky-500 rounded-full p-4 text-white mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+          </svg>
+        </div>
+        <h3 class="text-2xl font-bold text-blue-700">1 HARI</h3>
+        <p class="text-gray-600 mt-2 mb-5 text-center">Internet tanpa batas untuk aktivitas harian Anda.</p>
+        <div class="flex justify-between items-center w-full mb-4 text-sm text-gray-500">
+          <span class="flex items-center gap-2">📅 1 Hari</span>
+          <span class="text-pink-600 font-bold text-lg">Rp 5.000</span>
+        </div>
+        <button onclick="beliVoucher('1 HARI', 'Rp 5.000')"
+          class="bg-gradient-to-r from-blue-600 to-sky-500 text-white w-full py-2.5 rounded-xl font-semibold hover:scale-[1.02] hover:shadow-lg transition">
+          Beli Sekarang
+        </button>
+      </div>
+
+      <!-- Paket 1 Bulan -->
+      <div class="bg-white/80 backdrop-blur-md rounded-2xl shadow-xl hover:shadow-2xl transform hover:-translate-y-2 transition p-6 flex flex-col items-center w-full max-w-sm">
+        <div class="bg-gradient-to-tr from-blue-600 to-sky-500 rounded-full p-4 text-white mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+          </svg>
+        </div>
+        <h3 class="text-2xl font-bold text-blue-700">1 BULAN</h3>
+        <p class="text-gray-600 mt-2 mb-5 text-center">Solusi internet hemat untuk kebutuhan sebulan penuh.</p>
+        <div class="flex justify-between items-center w-full mb-4 text-sm text-gray-500">
+          <span class="flex items-center gap-2">🗓️ 30 Hari</span>
+          <span class="text-pink-600 font-bold text-lg">Rp 40.000</span>
+        </div>
+        <button onclick="beliVoucher('1 BULAN', 'Rp 40.000')"
+          class="bg-gradient-to-r from-blue-600 to-sky-500 text-white w-full py-2.5 rounded-xl font-semibold hover:scale-[1.02] hover:shadow-lg transition">
+          Beli Sekarang
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CARA MEMBELI ===== -->
+  <section id="how-to-buy" class="max-w-6xl mx-auto px-4 mt-20 mb-20">
+    <h2 class="text-center text-3xl font-bold text-blue-600 mb-12 relative">
+      Cara Membeli Voucher
+      <span class="block w-24 h-1 bg-blue-500 mx-auto mt-2 rounded-full"></span>
+    </h2>
+    <div class="grid md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-10 text-center">
+      <div class="bg-white/80 backdrop-blur-md shadow-md rounded-2xl p-8 hover:shadow-lg transition">
+        <div class="mx-auto mb-4 w-14 h-14 bg-blue-100 text-blue-600 flex items-center justify-center text-2xl font-bold rounded-full">1</div>
+        <h3 class="font-semibold text-lg text-gray-800 mb-2">Pilih Paket</h3>
+        <p class="text-gray-600 text-sm">Pilih paket voucher WiFi yang sesuai dengan kebutuhan Anda dari daftar di atas.</p>
+      </div>
+
+      <div class="bg-white/80 backdrop-blur-md shadow-md rounded-2xl p-8 hover:shadow-lg transition">
+        <div class="mx-auto mb-4 w-14 h-14 bg-blue-100 text-blue-600 flex items-center justify-center text-2xl font-bold rounded-full">2</div>
+        <h3 class="font-semibold text-lg text-gray-800 mb-2">Bayar Pesanan</h3>
+        <p class="text-gray-600 text-sm">Bayar menggunakan QRIS (Dana, ShopeePay, OVO, GoPay, dll).</p>
+      </div>
+
+      <div class="bg-white/80 backdrop-blur-md shadow-md rounded-2xl p-8 hover:shadow-lg transition">
+        <div class="mx-auto mb-4 w-14 h-14 bg-blue-100 text-blue-600 flex items-center justify-center text-2xl font-bold rounded-full">3</div>
+        <h3 class="font-semibold text-lg text-gray-800 mb-2">Dapatkan Voucher</h3>
+        <p class="text-gray-600 text-sm">Voucher otomatis dikirim ke WhatsApp Anda setelah pembayaran berhasil.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-blue-600 text-white py-6 text-center text-sm">
+    &copy; 2025 ND-HOTSPOT — Semua Hak Dilindungi
+  </footer>
+
+</body>
+</html>
